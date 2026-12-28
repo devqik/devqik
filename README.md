@@ -75,17 +75,13 @@ Sunday                   126 commits         ██░░░░░░░░░�
 🕑︎ Time Zone: Africa/Cairo
 
 💬 Programming Languages: 
-Terraform                14 mins             ███████████████░░░░░░░░░░   60.88 % 
-JSON                     4 mins              ████░░░░░░░░░░░░░░░░░░░░░   17.16 % 
-Other                    2 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   09.26 % 
-HCL                      1 min               █░░░░░░░░░░░░░░░░░░░░░░░░   05.74 % 
-Bash                     1 min               █░░░░░░░░░░░░░░░░░░░░░░░░   05.19 % 
+No Activity Tracked This Week
 
 🔥 Editors: 
-Cursor                   23 mins             █████████████████████████   100.00 % 
+No Activity Tracked This Week
 
 💻 Operating System: 
-Mac                      23 mins             █████████████████████████   100.00 % 
+No Activity Tracked This Week
 ```
 
 **I Mostly Code in TypeScript** 
